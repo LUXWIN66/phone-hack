@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: l3mon
+    runtime: docker
+    dockerfilePath: ./L3mon_Dockerfile
+    plan: free
+    region: singapore
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "22533"
